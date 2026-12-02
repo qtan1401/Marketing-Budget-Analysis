@@ -1,0 +1,15 @@
+# Data is downloaded by the notebook, not stored here
+marketing_campaign.csv
+*.csv
+
+# Notebook and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+outputs/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
